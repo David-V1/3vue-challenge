@@ -1,0 +1,127 @@
+.carousel {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-stack-md);
+}
+
+.viewport {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	align-items: center;
+	gap: var(--space-inline-sm);
+}
+
+.track {
+	display: grid;
+	grid-auto-flow: column;
+	grid-auto-columns: 85%;
+	gap: var(--space-grid-gap);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	overflow-x: auto;
+	overscroll-behavior-x: contain;
+	scroll-snap-type: x mandatory;
+	scroll-behavior: smooth;
+	scrollbar-width: none;
+}
+
+.track::-webkit-scrollbar {
+	display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.track {
+		scroll-behavior: auto;
+	}
+}
+
+.item {
+	scroll-snap-align: start;
+}
+
+.arrow {
+	display: none;
+}
+
+@media (min-width: 48rem) {
+	.viewport {
+		grid-template-columns: auto minmax(0, 1fr) auto;
+		gap: var(--space-grid-gap);
+	}
+
+	.track {
+		grid-auto-columns: calc((100% - var(--space-grid-gap)) / 2);
+	}
+
+	.previous {
+		grid-column: 1;
+	}
+
+	.track {
+		grid-column: 2;
+	}
+
+	.next {
+		grid-column: 3;
+	}
+
+	.arrow {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 2.5rem;
+		height: 2.5rem;
+		padding: 0;
+		border: var(--border-width-default) solid var(--color-border-default);
+		border-radius: 50%;
+		background-color: var(--color-background-page);
+		color: var(--color-icon-primary);
+		font-size: var(--font-size-body-medium);
+		cursor: pointer;
+	}
+
+	.arrow:hover:not(:disabled) {
+		background-color: var(--color-background-card);
+	}
+
+	.arrow:disabled {
+		cursor: default;
+		opacity: 0.4;
+	}
+}
+
+@media (min-width: 64rem) {
+	.track {
+		grid-auto-columns: calc((100% - 2 * var(--space-grid-gap)) / 3);
+	}
+}
+
+.dots {
+	display: flex;
+	justify-content: center;
+	gap: var(--space-inline-sm);
+}
+
+.dot {
+	display: grid;
+	place-items: center;
+	width: 1.5rem;
+	height: 1.5rem;
+	padding: 0;
+	border: none;
+	background: none;
+	cursor: pointer;
+}
+
+.dot::before {
+	content: "";
+	width: 0.8rem;
+	height: 0.8rem;
+	border-radius: 50%;
+	background-color: var(--color-indicator-inactive);
+}
+
+.dot[aria-current="true"]::before {
+	background-color: var(--color-indicator-active);
+}

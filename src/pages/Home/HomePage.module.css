@@ -1,0 +1,10 @@
+/* Page-owned loading and error states. */
+.status {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--space-stack-lg);
+	padding-block: var(--space-section-block);
+	padding-inline: var(--space-page-inline);
+	text-align: center;
+}

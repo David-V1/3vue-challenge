@@ -1,0 +1,33 @@
+.card {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	overflow: hidden;
+	border-radius: var(--radius-media);
+	background-color: var(--color-background-card);
+}
+
+.image {
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	object-fit: cover;
+}
+
+.body {
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+	gap: var(--space-stack-sm);
+	padding: var(--space-inset-card);
+}
+
+.title {
+	font-size: var(--font-size-heading-h5);
+	line-height: var(--line-height-heading-h5);
+}
+
+.description {
+	color: var(--color-text-secondary);
+	font-size: var(--font-size-body-small);
+	line-height: var(--line-height-body-small);
+}

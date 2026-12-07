@@ -1,0 +1,121 @@
+:root {
+	/* Background */
+	--color-background-page: var(--cream-100);
+	--color-background-section: var(--cream-200);
+	--color-background-card: var(--cream-300);
+	--color-background-brand-subtle: var(--green-100);
+	--color-background-inverse: var(--green-900);
+	--color-background-icon: var(--green-200);
+	--color-background-overlay: var(--neutral-black-60);
+
+	/* Text */
+	--color-text-primary: var(--green-900);
+	--color-text-secondary: var(--cream-800);
+	--color-text-brand: var(--green-700);
+	--color-text-inverse: var(--cream-100);
+	--color-text-accent-inverse: var(--green-300);
+	--color-text-on-brand: var(--cream-100);
+
+	/* Button */
+	--color-background-button-primary: var(--green-600);
+	--color-background-button-primary-hover: var(--green-700);
+
+	/* Icon */
+	--color-icon-primary: var(--green-900);
+	--color-icon-brand: var(--green-700);
+	--color-icon-inverse: var(--cream-100);
+
+	/* Border */
+	--color-border-default: var(--cream-400);
+	--color-border-inverse: var(--cream-300);
+	--color-border-inverse-subtle: var(--dry-sage-500);
+	--color-border-brand-subtle: var(--green-300);
+	--color-border-accent: var(--apricot-200);
+	--border-width-default: var(--border-width-1);
+
+	/* Indicator */
+	--color-indicator-active: var(--green-700);
+	--color-indicator-inactive: var(--cream-500);
+
+	--color-border-focus: var(--green-600);
+	--border-width-focus: var(--border-width-2);
+
+	/* Font family */
+	--font-family-heading: var(--font-family-cormorant-garamond); /* Display, Heading, Quote */
+	--font-family-body: var(--font-family-dm-sans); /* Body, Label, Caption, Overline and all other text */
+
+	--font-weight-heading: var(--font-weight-600); /* Display and Heading; set on h1–h6 in global.css */
+
+	/* Display (heading family) */
+	--font-size-display-large: clamp(var(--font-size-56), 2.6197rem + 3.7559vw, var(--font-size-96));
+	--line-height-display-large: var(--line-height-100);
+	--font-size-display-small: clamp(var(--font-size-44), 2.1338rem + 2.6291vw, var(--font-size-72));
+	--line-height-display-small: var(--line-height-105);
+
+	/* Heading (heading family) */
+	--font-size-heading-h1: clamp(var(--font-size-44), 2.4859rem + 1.1268vw, var(--font-size-56));
+	--line-height-heading-h1: var(--line-height-110);
+	--font-size-heading-h2: clamp(var(--font-size-36), 2.0739rem + 0.7512vw, var(--font-size-44));
+	--line-height-heading-h2: var(--line-height-115);
+	--font-size-heading-h3: clamp(var(--font-size-28), 1.5739rem + 0.7512vw, var(--font-size-36));
+	--line-height-heading-h3: var(--line-height-120);
+	--font-size-heading-h4: var(--font-size-28);
+	--line-height-heading-h4: var(--line-height-125);
+	--font-size-heading-h5: var(--font-size-20);
+	--line-height-heading-h5: var(--line-height-125);
+
+	/* Quote (heading family) */
+	--font-size-quote: var(--font-size-28);
+	--line-height-quote: var(--line-height-140);
+
+	/* Body (body family) */
+	--font-size-body-large: var(--font-size-18);
+	--line-height-body-large: var(--line-height-160);
+	--font-size-body-medium: var(--font-size-16);
+	--line-height-body-medium: var(--line-height-150);
+	--font-size-body-small: var(--font-size-14);
+	--line-height-body-small: var(--line-height-150);
+
+	/* Label (body family) */
+	--font-size-label-large: var(--font-size-16);
+	--line-height-label-large: var(--line-height-120);
+	--font-size-label-medium: var(--font-size-14);
+	--line-height-label-medium: var(--line-height-120);
+	--font-size-label-small: var(--font-size-12);
+	--line-height-label-small: var(--line-height-120);
+
+	/* Caption and Overline (body family) */
+	--font-size-caption: var(--font-size-12);
+	--line-height-caption: var(--line-height-140);
+	--font-size-overline: var(--font-size-12);
+	--line-height-overline: var(--line-height-120);
+	--letter-spacing-overline: var(--letter-spacing-15);
+
+	--space-page-inline: var(--space-24); /* Minimum gutter between page content and viewport edge */
+	--space-section-block: var(--space-48); /* Vertical padding of a page section */
+	--space-section-block-sm: var(--space-32); /* Vertical padding of a compact band, such as the partner logos */
+	--space-layout-gap: var(--space-32); /* Between major layout columns or rows, narrow screens */
+	--space-layout-gap-lg: var(--space-80); /* Between major layout columns, wide screens */
+	--space-stack-sm: var(--space-8); /* Between tightly related stacked text (eyebrow, title, subtitle) */
+	--space-stack-md: var(--space-24); /* Between content groups within a section's text column */
+	--space-stack-lg: var(--space-32); /* Between larger stacked content groups */
+	--space-inline-sm: var(--space-8); /* Between an icon and its label */
+	--space-inline-lg: var(--space-32); /* Between adjacent controls, such as a group of buttons */
+	--space-inline-xl: var(--space-48); /* Between the items of a horizontal nav */
+	--space-inset-control-block: var(--space-12); /* Vertical padding inside controls */
+	--space-inset-control-inline: var(--space-24); /* Horizontal padding inside controls */
+	--space-inset-control-icon: var(--space-8); /* Padding inside icon-only controls */
+	--space-inset-icon-lg: var(--space-16); /* Padding between a large icon and its circular background */
+	--space-inset-card: var(--space-16); /* Padding inside a card's content area */
+	--space-grid-gap: var(--space-24); /* Between repeated items such as cards */
+
+	--size-icon-md: var(
+		--size-24
+	); /* Icons of icon-only controls in the header and footer; icons are 1em, so set as font-size */
+	--size-icon-lg: var(--size-32); /* Feature icons, such as the pillars'; set as font-size */
+	--size-logo: var(--size-40); /* Height of the brand logo in the header and footer */
+	--size-partner-logo: var(--size-40); /* Height of the box each partner logo is scaled to fit */
+
+	--radius-control: var(--radius-4); /* Buttons and other controls */
+	--radius-media: var(--radius-8); /* Images and media frames */
+}

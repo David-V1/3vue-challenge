@@ -1,0 +1,1 @@
+export { FeaturedProductSection } from "./FeaturedProductSection";

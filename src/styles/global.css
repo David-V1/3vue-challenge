@@ -1,0 +1,85 @@
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+/* In-page anchor links glide to their section, unless the user asks for less motion. */
+@media (prefers-reduced-motion: no-preference) {
+	html {
+		scroll-behavior: smooth;
+	}
+}
+
+* {
+	margin: 0;
+}
+
+body {
+	min-height: 100vh;
+	background-color: var(--color-background-page);
+	color: var(--color-text-primary);
+	font-family: var(--font-family-body);
+	font-size: var(--font-size-body-medium);
+	line-height: var(--line-height-body-medium);
+}
+
+img,
+picture,
+svg,
+video {
+	display: block;
+	max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+	font: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-family: var(--font-family-heading);
+	font-weight: var(--font-weight-heading);
+}
+
+h1 {
+	font-size: var(--font-size-heading-h1);
+	line-height: var(--line-height-heading-h1);
+}
+
+h2 {
+	font-size: var(--font-size-heading-h2);
+	line-height: var(--line-height-heading-h2);
+}
+
+h3 {
+	font-size: var(--font-size-heading-h3);
+	line-height: var(--line-height-heading-h3);
+}
+
+h4 {
+	font-size: var(--font-size-heading-h4);
+	line-height: var(--line-height-heading-h4);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+	overflow-wrap: break-word;
+}
+
+:focus-visible {
+	outline: var(--border-width-focus) solid var(--color-border-focus);
+	outline-offset: 2px;
+}

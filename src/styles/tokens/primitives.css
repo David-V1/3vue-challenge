@@ -1,0 +1,141 @@
+:root {
+	/* Color: apricot */
+	--apricot-100: #f6e9d9ff;
+	--apricot-200: #ecd2b4ff;
+	--apricot-300: #e3bc8eff;
+	--apricot-400: #d9a569ff;
+	--apricot-500: #d08f43ff;
+	--apricot-600: #a67236ff;
+	--apricot-700: #7d5628ff;
+	--apricot-800: #53391bff;
+	--apricot-900: #2a1d0dff;
+
+	/* Color: dry sage */
+	--dry-sage-100: #edefe6ff;
+	--dry-sage-200: #dbdfcdff;
+	--dry-sage-300: #c9cfb4ff;
+	--dry-sage-400: #b7bf9bff;
+	--dry-sage-500: #a5af82ff;
+	--dry-sage-600: #848c68ff;
+	--dry-sage-700: #63694eff;
+	--dry-sage-800: #424634ff;
+	--dry-sage-900: #21231aff;
+
+	/* Color: green */
+	--green-100: #e1ead7ff;
+	--green-200: #c2d4afff;
+	--green-300: #a4bf86ff;
+	--green-400: #85a95eff;
+	--green-500: #679436ff;
+	--green-600: #52762bff;
+	--green-700: #3e5920ff;
+	--green-800: #293b16ff;
+	--green-900: #151e0bff;
+
+	/* Color: evergreen */
+	--evergreen-100: #ced7d3ff;
+	--evergreen-200: #9dafa7ff;
+	--evergreen-300: #6b887cff;
+	--evergreen-400: #3a6050ff;
+	--evergreen-500: #093824ff;
+	--evergreen-600: #072d1dff;
+	--evergreen-700: #052216ff;
+	--evergreen-800: #04160eff;
+	--evergreen-900: #020b07ff;
+
+	/* Color: cream */
+	--cream-100: #fbf8f5ff;
+	--cream-200: #f7f2ebff;
+	--cream-300: #f3ebe0ff;
+	--cream-400: #efe5d6ff;
+	--cream-500: #ebdeccff;
+	--cream-600: #bcb2a3ff;
+	--cream-700: #8d857aff;
+	--cream-800: #5e5952ff;
+	--cream-900: #2f2c29ff;
+
+	/* Color: red */
+	--red-100: #f0dad5ff;
+	--red-200: #e1b5acff;
+	--red-300: #d29182ff;
+	--red-400: #c36c59ff;
+	--red-500: #b4472fff;
+	--red-600: #903926ff;
+	--red-700: #6c2b1cff;
+	--red-800: #481c13ff;
+	--red-900: #240e09ff;
+
+	/* Color: blue */
+	--blue-100: #d9e1e8ff;
+	--blue-200: #b2c4d0ff;
+	--blue-300: #8ca6b9ff;
+	--blue-400: #6589a1ff;
+	--blue-500: #3f6b8aff;
+	--blue-600: #32566eff;
+	--blue-700: #264053ff;
+	--blue-800: #192b37ff;
+	--blue-900: #0d151cff;
+
+	/* Color: neutral */
+	--neutral-black: #000000ff;
+	--neutral-white: #ffffffff;
+	--neutral-black-50: #00000080;
+	--neutral-white-50: #ffffff80;
+	--neutral-black-60: #00000099;
+
+	/* Typography */
+	--font-family-cormorant-garamond: "Cormorant Garamond", serif;
+	--font-family-dm-sans: "DM Sans", sans-serif;
+
+	/* Size */
+	--font-size-12: 0.75rem;
+	--font-size-14: 0.875rem;
+	--font-size-16: 1rem;
+	--font-size-18: 1.125rem;
+	--font-size-20: 1.25rem;
+	--font-size-28: 1.75rem;
+	--font-size-36: 2.25rem;
+	--font-size-44: 2.75rem;
+	--font-size-56: 3.5rem;
+	--font-size-72: 4.5rem;
+	--font-size-96: 6rem;
+
+	/* Weights */
+	--font-weight-600: 600;
+
+	/* Line heights */
+	--line-height-100: 1;
+	--line-height-105: 1.05;
+	--line-height-110: 1.1;
+	--line-height-115: 1.15;
+	--line-height-120: 1.2;
+	--line-height-125: 1.25;
+	--line-height-140: 1.4;
+	--line-height-150: 1.5;
+	--line-height-160: 1.6;
+
+	/* Letter spacing */
+	--letter-spacing-15: 0.15em;
+
+	/* Spacing */
+	--space-8: 0.5rem;
+	--space-12: 0.75rem;
+	--space-16: 1rem;
+	--space-24: 1.5rem;
+	--space-32: 2rem;
+	--space-48: 3rem;
+	--space-80: 5rem;
+
+	/* Size: icons, logos, etc. */
+	--size-24: 1.5rem;
+	--size-32: 2rem;
+	--size-40: 2.5rem;
+
+	/* Radius */
+	--radius-4: 0.25rem;
+	--radius-8: 0.5rem;
+
+	/* Border width */
+	--border-width-1: 1px;
+	--border-width-2: 2px;
+}
