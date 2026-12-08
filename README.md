@@ -2,6 +2,8 @@
 
 A single-page wellness landing page built from a Figma design with React, TypeScript and Vite. Its two product sections load their content from a public API; the rest of the page is static design content.
 
+[![Checkout live website](https://img.shields.io/badge/Checkout_live_website-2E7D32?style=for-the-badge&logo=netlify&logoColor=white)](https://3vue-challenge.netlify.app/)
+
 ## Getting started
 
 ### Requirements
@@ -53,10 +55,10 @@ No router, state library or UI framework: it is one page.
 
 ### API
 
-Content comes from one public endpoint:
+Content comes from one public endpoint, defined in [`src/api/client.ts`](src/api/client.ts):
 
 ```
-https://code-interview-challenge-**********************.json
+https://code-interview-challenge-default-rtdb.firebaseio.com/modules.json
 ```
 
 The page makes a single request and shares it between both product sections. It shows a loading message while waiting, and an error message with a retry button if the request fails. The static sections render straight away, whatever the state of the request.
