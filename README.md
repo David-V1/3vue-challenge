@@ -2,7 +2,7 @@
 
 A single-page wellness landing page built from a Figma design with React, TypeScript and Vite. Its two product sections load their content from a public API; the rest of the page is static design content.
 
-[![Checkout live website](https://img.shields.io/badge/Checkout_live_website-2E7D32?style=for-the-badge&logo=netlify&logoColor=white)](https://3vue-challenge.netlify.app/)
+[![Checkout live website](docs/live-website-button.svg)](https://3vue-challenge.netlify.app/)
 
 ## Getting started
 
